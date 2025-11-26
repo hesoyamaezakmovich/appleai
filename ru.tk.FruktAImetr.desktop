@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+X-Nemo-Application-Type=silica-qt5
+Name=ФруктAIметр
+Icon=ru.tk.FruktAImetr
+Exec=ru.tk.FruktAImetr
+Comment=Анализ качества яблок с помощью ИИ
+Categories=Application;Science;
